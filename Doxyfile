@@ -1,0 +1,16 @@
+PROJECT_NAME           = "Sistema de confort termico y control de acceso"
+PROJECT_NUMBER         = 2.0
+OUTPUT_DIRECTORY       = docs
+INPUT                  = proyectoMaquinaEstados README.md
+FILE_PATTERNS          = *.ino *.md
+EXTENSION_MAPPING      = ino=C++
+OUTPUT_LANGUAGE        = Spanish
+USE_MDFILE_AS_MAINPAGE = README.md
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+SOURCE_BROWSER         = YES
+RECURSIVE              = YES
